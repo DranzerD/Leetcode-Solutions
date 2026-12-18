@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/DranzerD/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/DranzerD/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
