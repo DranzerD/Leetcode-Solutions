@@ -5,17 +5,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0045-jump-game-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/DranzerD/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/DranzerD/Leetcode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
