@@ -95,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DranzerD/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Database
+|  |
+| ------- |
+| [1907-count-salary-categories](https://github.com/DranzerD/Leetcode-Solutions/tree/master/1907-count-salary-categories) |
 <!---LeetCode Topics End-->
